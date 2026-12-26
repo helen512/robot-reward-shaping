@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.pixi/
+.pytest_cache/
+/data/
+/logs/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.pdf
+*.pem
+*.key
+*.mp4
